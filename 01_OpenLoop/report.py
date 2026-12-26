@@ -10,7 +10,7 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser(description='Отчёт Bench2Drive по сохранённым прогнозам')
-parser.add_argument('--input', type=Path, default=root / 'Saved_information/h10')
+parser.add_argument('--input', type=Path, default=root / 'Saved_information/h20')
 parser.add_argument('--output', type=Path)
 parser.add_argument('--plot-trajectories', type=int, default=8)
 parser.add_argument('--scene')
